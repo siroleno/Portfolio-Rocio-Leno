@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: serif, sans-serif;
+    background-color: #df98d9; 
+    color: #1b0c1a; 
+}
+
+
+header {
+    text-align: center;
+    padding: 40px;
+    background-color: #583e55;
+}
+
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+.sobre-mi {
+    padding: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffcdf4;
+}
